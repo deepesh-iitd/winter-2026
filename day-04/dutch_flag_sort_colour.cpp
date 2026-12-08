@@ -1,0 +1,18 @@
+#include <bits/stdc++.h>
+using namespace std;
+class Solution {
+public:
+    void sortColors(vector<int>& nums) {
+        int l=0;
+        int m=0;
+        int h=nums.size()-1;
+        while( h>=m){
+            if(nums[m]==0){
+                swap(nums[m],nums[l]);l++;m++;}
+            else if(nums[m]==2){
+                swap(nums[m],nums[h]);h--;}
+            else{m++;}
+        }
+
+    }
+};
